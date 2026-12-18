@@ -3,13 +3,21 @@
 
 I spent 20+ years in advertising and media production. Now I build AI-first products for real businesses. I'm finishing the 4Geeks Academy AI Engineering program and I'm open to Applied AI Engineer roles.
 
+## 🤖 AI agents
+
+| Agent | What it shows |
+| --- | --- |
+| [**Advantage AI intake agent**](https://github.com/Rickycastro1940/advantage-ai-intake-agent) | Tool-calling agent in a plain-Python loop: grounded answers with sources, lead qualification, consent-gated CRM writes, a 12-case eval harness, 25 tests, CI |
+| [**Kommercial Kings campaign agent**](https://github.com/Rickycastro1940/kommercial-kings-campaign-agent) | Campaign-planning agent: demo matching, channel plans with lead time, timed 30/60s script outlines, prompt-injection and pricing guardrails, evals, 29 tests, CI |
+| [**Brasaland AI platform**](https://github.com/Rickycastro1940/brasaland-ai-platform) | Inventory agent, RAG with streaming WebSocket chat, Celery jobs, Prefect KPI pipeline, real-time alerts, 166 tests |
+
 ## 🚀 What I'm building
 
 | Project | What it is | Links |
 | --- | --- | --- |
-| **Advantage AI Solutions** | My AI-first services company. B2B site in Next.js, React and Tailwind, plus a FastAPI service assistant that gives source-linked answers | [Site repo](https://github.com/Rickycastro1940/advantageAI) · [API repo](https://github.com/Rickycastro1940/advantage-ai-solutions-api) · [Live](https://advantageaisolutions.pro) |
+| **Advantage AI Solutions** | My AI-first services company. B2B site in Next.js, React and Tailwind, plus a FastAPI service assistant that gives source-linked answers | [Site repo](https://github.com/Rickycastro1940/advantageAI) · [Agent](https://github.com/Rickycastro1940/advantage-ai-intake-agent) · [API repo](https://github.com/Rickycastro1940/advantage-ai-solutions-api) · [Live](https://advantageaisolutions.pro) |
 | **Brasaland** | AI-powered restaurant operations case study: Python, FastAPI, a tool-calling inventory agent, searchable company knowledge, real-time alerts and automated reporting | [Public site](https://github.com/Rickycastro1940/brasaland-website) · [AI platform](https://github.com/Rickycastro1940/brasaland-ai-platform) · [Live](https://www.brasalandrestaurant.com) |
-| **Kommercial Kings** | My creative and marketing agency: expo app, editorial site and client builds | [Expo app](https://github.com/Rickycastro1940/kommercial-kings-app) · [Agency site](https://github.com/Rickycastro1940/kommercial-kings-site) · [Client preview](https://github.com/Rickycastro1940/screen-printing-quotes) |
+| **Kommercial Kings** | My creative and marketing agency: expo app, editorial site and client builds | [Expo app](https://github.com/Rickycastro1940/kommercial-kings-app) · [Agent](https://github.com/Rickycastro1940/kommercial-kings-campaign-agent) · [Agency site](https://github.com/Rickycastro1940/kommercial-kings-site) · [Client preview](https://github.com/Rickycastro1940/screen-printing-quotes) |
 | **South Florida Loop** | Local discovery for Miami and Broward | [Repo](https://github.com/Rickycastro1940/south-florida-loop) |
 
 ## 🧠 Also on here
