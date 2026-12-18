@@ -15,8 +15,6 @@ I spent 20+ years in advertising and media production. Now I build AI-first prod
 ## 🧠 Also on here
 
 - **Machine learning:** [K-Means housing clustering](https://github.com/Rickycastro1940/kmeans-project)
-- **Front end:** [Wanderlust Explorer](https://github.com/Rickycastro1940/nextjs-wanderlust-explorer) · [Airbnb UI clone](https://github.com/Rickycastro1940/airbnb-ui-clone)
-- **Data:** [EduTrack SQL data audit](https://github.com/Rickycastro1940/edutrack-data-audit-sql)
 
 ## 📫 Reach me
 
