@@ -20,10 +20,6 @@ I spent 20+ years in advertising and media production. Now I build AI-first prod
 | **Kommercial Kings** | My creative and marketing agency: expo app, editorial site and client builds | [Expo app](https://github.com/Rickycastro1940/kommercial-kings-app) · [Agent](https://github.com/Rickycastro1940/kommercial-kings-campaign-agent) · [Agency site](https://github.com/Rickycastro1940/kommercial-kings-site) · [Client preview](https://github.com/Rickycastro1940/screen-printing-quotes) |
 | **South Florida Loop** | Local discovery for Miami and Broward | [Repo](https://github.com/Rickycastro1940/south-florida-loop) |
 
-## 🧠 Also on here
-
-- **Machine learning:** [K-Means housing clustering](https://github.com/Rickycastro1940/kmeans-project)
-
 ## 📫 Reach me
 
 - Email: **rchong1940@gmail.com**
