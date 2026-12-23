@@ -9,7 +9,7 @@ I spent 20+ years in advertising and media production. Now I build AI-first prod
 | --- | --- |
 | [**Advantage AI intake agent**](https://github.com/Rickycastro1940/advantage-ai-intake-agent) | Tool-calling agent in a plain-Python loop: grounded answers with sources, lead qualification, consent-gated CRM writes, a 12-case eval harness, 25 tests, CI |
 | [**Kommercial Kings campaign agent**](https://github.com/Rickycastro1940/kommercial-kings-campaign-agent) | Campaign-planning agent: demo matching, channel plans with lead time, timed 30/60s script outlines, prompt-injection and pricing guardrails, evals, 29 tests, CI |
-| [**Brasaland AI platform**](https://github.com/Rickycastro1940/brasaland-ai-platform) | Inventory agent, RAG with streaming WebSocket chat, Celery jobs, Prefect KPI pipeline, real-time alerts, 166 tests |
+| [**Brasaland AI platform**](https://github.com/Rickycastro1940/brasaland-ai-platform) | Inventory agent with tracing and guardrails, LangGraph supplier approval, guest concierge, RAG with re-ranking and streaming chat, sales forecasting, Celery jobs, Prefect KPI pipeline, 263 tests |
 
 ## 🚀 What I'm building
 
