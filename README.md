@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Ricardo Chong</h1>
 <h3 align="center">Marketing director turned AI engineer · South Florida</h3>
 
-I spent 20+ years in advertising and media production. Now I build AI-first products for real businesses. I'm finishing the 4Geeks Academy AI Engineering program and I'm open to Applied AI Engineer roles.
+I spent 20+ years in advertising and media production. Now I build AI-first products for real businesses. I completed the 4Geeks Academy AI Engineering program, and I'm open to Applied AI Engineer roles.
 
 ## 🤖 AI agents
 
